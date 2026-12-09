@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    image: sgd-inr-converter:latest
+    container_name: sgd-inr-converter
+    ports:
+      - "80:8000"
+    restart: unless-stopped

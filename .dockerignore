@@ -1,0 +1,10 @@
+.git
+.github
+.venv
+__pycache__/
+*.pyc
+.env
+test_app.py
+Dockerfile
+docker-compose.yml
+README.md
